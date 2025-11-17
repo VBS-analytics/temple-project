@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Node
+frontend/node_modules/
+frontend/dist/
+node-dist/
+
+# Django
+/staticfiles/
+/media/
+
+# Env files
+.env
+*.env
+
+# Archives
+*.tar.gz
